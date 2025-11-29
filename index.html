@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prognoza pogody</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <header>
+        <h1>Prognoza pogody</h1>
+        <div class="header-right">
+            <button id="toggleDark">🌙 Tryb ciemny/jasny</button>
+        </div>
+    </header>
+
+    <section id="locationSelector">
+        <input type="text" id="cityName" placeholder="Wpisz miasto">
+        <button id="setLocation">Pokaż pogodę</button>
+    </section>
+
+    <section id="currentWeather">
+        <h2>Ładowanie pogody...</h2>
+    </section>
+
+    <h3>Prognoza na 7 dni</h3>
+    <section id="forecast"></section>
+
+    <section id="charts">
+        <h3>Wykres godzinowy</h3>
+        <canvas id="chartHourly" width="700" height="250"></canvas>
+
+        <h3>Wykres tygodniowy</h3>
+        <canvas id="chartWeekly" width="700" height="250"></canvas>
+    </section>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
